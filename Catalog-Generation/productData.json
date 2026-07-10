@@ -1,0 +1,839 @@
+[
+    {
+        "id": 856113,
+        "name": "Bellisima Azura",
+        "full_path": "upload_design/8774/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq25.webp",
+        "sku": "",
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq25.webp",
+            "upload_design/8774/600x1200mm/o_1jcgd74j11p2b2d21oa1o0d1u0kn.webp",
+            "upload_design/8774/600x1200mm/o_1jcgd74j1ipf10sf126rgas8jao.webp",
+            "upload_design/8774/600x1200mm/o_1jcgd74j122b195919fc3bj3j4p.webp",
+            "upload_design/8774/600x1200mm/o_1jcgd74j11874r3h54f1c74160tq.webp",
+            "upload_design/8774/600x1200mm/o_1jcgd74j11jj2105ct0jq721d9dr.webp",
+            "upload_design/8774/600x1200mm/o_1jcgd74j1oss19dh14sup3s3as.webp"
+        ]
+    },
+    {
+        "id": 698008,
+        "name": "MONALISA ONYX AQUA GMYK",
+        "full_path": "upload_design/8774/800x1600CM/o_1ipjoo61mcqfm7l1vum1pd11uvdi.webp",
+        "sku": "",
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 32570,
+                "name": "800 x 1600 CM",
+                "size_width": "800",
+                "size_height": "1600"
+            },
+            {
+                "id": 32571,
+                "name": "60 x 120 CM",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/800x1600CM/o_1ipjoo61mcqfm7l1vum1pd11uvdi.webp",
+            "upload_design/8774/800x1600CM/o_1ipjoom4g1ivs1k041jae1df01qqqm.webp",
+            "upload_design/8774/800x1600CM/o_1ipjoom4g19ek4le1u8c1ge01eqtl.webp",
+            "upload_design/8774/800x1600CM/o_1ipjoom4gkmmiue1g6sibkbd3k.webp"
+        ]
+    },
+    {
+        "id": 698001,
+        "name": "SUPEREX PEARL DECOR-R1",
+        "full_path": "upload_design/8774/600600mm/o_1jkps754g1scsqp3i0ptiri4ui.webp",
+        "sku": "",
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 40090,
+                "name": "600 * 600 mm",
+                "size_width": "600",
+                "size_height": "600"
+            },
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600600mm/o_1jkps754g1scsqp3i0ptiri4ui.webp"
+        ]
+    },
+    {
+        "id": 697997,
+        "name": "SLATE GREY STRAPES",
+        "full_path": "upload_design/8774/600x1200mm/o_1ipjof92219gskil1c3cepde5f1c.webp",
+        "sku": "",
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600x1200mm/o_1ipjof92219gskil1c3cepde5f1c.webp"
+        ]
+    },
+    {
+        "id": 697996,
+        "name": "ONYX MERIDA_ADS_16C039_ENDLESS (2)",
+        "full_path": "upload_design/8774/600x1200mm/o_1ipjof922gv08g81e7vnn6tb61b.webp",
+        "sku": null,
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600x1200mm/o_1ipjof922gv08g81e7vnn6tb61b.webp",
+            "upload_design/8774/600x1200mm/o_1ipjoiflf172f1t0d1hrdjb2lssi.webp",
+            "upload_design/8774/600x1200mm/o_1ipjoilcqms51qbbfnepp1thtn.webp"
+        ]
+    },
+    {
+        "id": 697995,
+        "name": "MONACO SILVER-F2",
+        "full_path": "upload_design/8774/600x1200mm/o_1ipjof922h4p1n401ip61rtv1o0g1a.webp",
+        "sku": null,
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600x1200mm/o_1ipjof922h4p1n401ip61rtv1o0g1a.webp",
+            "upload_design/8774/600x1200mm/o_1ipjoh4arcq0132q16mgn0r16q8k.webp",
+            "upload_design/8774/600x1200mm/o_1ipjoh4ar129740r1g8j5a9nj6l.webp",
+            "upload_design/8774/600x1200mm/o_1ipjoh4artjiir2vqm1fqe1pcmm.webp"
+        ]
+    },
+    {
+        "id": 697994,
+        "name": "CHARCOAL BLACK STRAPES (1)",
+        "full_path": "upload_design/8774/600x1200mm/o_1ipjof9221apilbid0t10gn7ep19.webp",
+        "sku": "",
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600x1200mm/o_1ipjof9221apilbid0t10gn7ep19.webp"
+        ]
+    },
+    {
+        "id": 697993,
+        "name": "BUTTER MATT",
+        "full_path": "upload_design/8774/600x1200mm/o_1ipjof92211fehh411bolsl1dl518.webp",
+        "sku": null,
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39585,
+                "name": "600 x 1200 mm",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/600x1200mm/o_1ipjof92211fehh411bolsl1dl518.webp",
+            "upload_design/8774/600x1200mm/o_1ipjogd7asvr1pql1cjh1s7f1ng2i.webp"
+        ]
+    },
+    {
+        "id": 696994,
+        "name": "GEMSTONE R1",
+        "full_path": "upload_design/8774/120x240CM/o_1ip7139fv1han14gnm4op0fo11e_1777380360.webp",
+        "sku": null,
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 32569,
+                "name": "120 x 240 CM",
+                "size_width": "1200",
+                "size_height": "2400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/120x240CM/o_1ip7139fv1han14gnm4op0fo11e_1777380360.webp"
+        ]
+    },
+    {
+        "id": 696898,
+        "name": "VEGAS BROWN",
+        "full_path": "upload_design/8774/60x120CM/o_1ip6orluj17ni1oc713eu1t0p1kohu.webp",
+        "sku": null,
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 32571,
+                "name": "60 x 120 CM",
+                "size_width": "1200",
+                "size_height": "600"
+            }
+        ],
+        "images": [
+            "upload_design/8774/60x120CM/o_1ip6orluj17ni1oc713eu1t0p1kohu.webp"
+        ]
+    },
+    {
+        "id": 642178,
+        "name": "Hexa Tile1",
+        "full_path": "upload_design/8774/HexaTile/o_1ic2umscc4lpm3n1esf1vu810k4a.webp",
+        "sku": "",
+        "surface_type": [
+            "0",
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39499,
+                "name": "Hexa Tile",
+                "size_width": "600",
+                "size_height": "523"
+            }
+        ],
+        "images": [
+            "upload_design/8774/HexaTile/o_1ic2umscc4lpm3n1esf1vu810k4a.webp"
+        ]
+    },
+    {
+        "id": 642177,
+        "name": "Stripe Tile-01",
+        "full_path": "upload_design/8774/Stripetile/o_1ic2u54q41tg16meg9k1cj71e82a.webp",
+        "sku": "",
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39498,
+                "name": "Stripe tile",
+                "size_width": "600",
+                "size_height": "622"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Stripetile/o_1ic2u54q41tg16meg9k1cj71e82a.webp"
+        ]
+    },
+    {
+        "id": 641231,
+        "name": "Evergreen Brume",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21ejmif811p1t2rin72k.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21ejmif811p1t2rin72k.webp"
+        ]
+    },
+    {
+        "id": 641230,
+        "name": "Coffee Brown",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf23671gpc3id1ps81g8e2j.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf23671gpc3id1ps81g8e2j.webp"
+        ]
+    },
+    {
+        "id": 641229,
+        "name": "Warm Taupe",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2d741vml1vr9117l5do2i.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2d741vml1vr9117l5do2i.webp"
+        ]
+    },
+    {
+        "id": 641228,
+        "name": "Green Fog",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf219a1ehs1knq9etlt2h.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf219a1ehs1knq9etlt2h.webp"
+        ]
+    },
+    {
+        "id": 641227,
+        "name": "Pthalo Blue",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2gd1eaikj85go16om2g.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2gd1eaikj85go16om2g.webp"
+        ]
+    },
+    {
+        "id": 641226,
+        "name": "Washed Crimson",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2ii51p0t1slc19f31gsi2f.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2ii51p0t1slc19f31gsi2f.webp"
+        ]
+    },
+    {
+        "id": 641225,
+        "name": "Misty Blue Grey",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2dihj4p1vvma5c19uf2e.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2dihj4p1vvma5c19uf2e.webp"
+        ]
+    },
+    {
+        "id": 641224,
+        "name": "Raw Umber",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2rro1q831ovke0sg3k2d.webp",
+        "sku": "",
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2rro1q831ovke0sg3k2d.webp"
+        ]
+    },
+    {
+        "id": 641223,
+        "name": "Hamburg Gray",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21un8pr11bejqaf1nol2c.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21un8pr11bejqaf1nol2c.webp"
+        ]
+    },
+    {
+        "id": 641222,
+        "name": "Blue Grey",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2aef1b2ptloc57o7e2b.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2aef1b2ptloc57o7e2b.webp"
+        ]
+    },
+    {
+        "id": 641221,
+        "name": "Pale Crimson",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21c9j62igl51p2v1slm2a.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21c9j62igl51p2v1slm2a.webp"
+        ]
+    },
+    {
+        "id": 641220,
+        "name": "Naval",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf216k479a1r1n2j1o8s29.webp",
+        "sku": "",
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf216k479a1r1n2j1o8s29.webp"
+        ]
+    },
+    {
+        "id": 641219,
+        "name": "Dusty Violet",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21cnlf9d1b951gok1rq428.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21cnlf9d1b951gok1rq428.webp"
+        ]
+    },
+    {
+        "id": 641218,
+        "name": "Cadmium Yellow",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf215fm11g89udoq41u0427.webp",
+        "sku": "",
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf215fm11g89udoq41u0427.webp"
+        ]
+    },
+    {
+        "id": 641217,
+        "name": "Deep Green",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21poli21i7877r1g4626.webp",
+        "sku": "",
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21poli21i7877r1g4626.webp"
+        ]
+    },
+    {
+        "id": 641216,
+        "name": "Deep Violet",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2im91g9mjtu1a9n1eam25.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2im91g9mjtu1a9n1eam25.webp"
+        ]
+    },
+    {
+        "id": 641215,
+        "name": "Nutmeg Brown",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf217041q4sujgkkn1du524.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf217041q4sujgkkn1du524.webp"
+        ]
+    },
+    {
+        "id": 641214,
+        "name": "Fresh Linens",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21lf98bcq41jvbrk23.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21lf98bcq41jvbrk23.webp"
+        ]
+    },
+    {
+        "id": 641213,
+        "name": "Beige Sage",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2sr5111q1qitt481f6h22.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2sr5111q1qitt481f6h22.webp"
+        ]
+    },
+    {
+        "id": 641212,
+        "name": "Naples Yellow",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21vag1ku4kj19sv1eri21.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21vag1ku4kj19sv1eri21.webp"
+        ]
+    },
+    {
+        "id": 641211,
+        "name": "Yolky Mayo",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21ilm2ckcvp701v9o20.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21ilm2ckcvp701v9o20.webp"
+        ]
+    },
+    {
+        "id": 641210,
+        "name": "Solky Bamboo",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2bvf5dhve11hk91h961v.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2bvf5dhve11hk91h961v.webp"
+        ]
+    },
+    {
+        "id": 641209,
+        "name": "White Linen",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21goj7b11jkg1ufv1ma31u.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21goj7b11jkg1ufv1ma31u.webp"
+        ]
+    },
+    {
+        "id": 641208,
+        "name": "Red Deer Velvet",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2157fede1c69cvhgvj1t.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2157fede1c69cvhgvj1t.webp"
+        ]
+    },
+    {
+        "id": 641207,
+        "name": "Teal Fog",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21c444l21g6i1tqr1m621s.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21c444l21g6i1tqr1m621s.webp"
+        ]
+    },
+    {
+        "id": 641206,
+        "name": "Rum Raisin",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2i9g121jcb19pn18er1r.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2i9g121jcb19pn18er1r.webp"
+        ]
+    },
+    {
+        "id": 641205,
+        "name": "Pastel Olive",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf21d6ijsbq391omj1h361q.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf21d6ijsbq391omj1h361q.webp"
+        ]
+    },
+    {
+        "id": 641204,
+        "name": "Porcini",
+        "full_path": "upload_design/8774/Walls/o_1ibbk2tf2t641blq1okt1g92jen1p.webp",
+        "sku": null,
+        "surface_type": [
+            "1"
+        ],
+        "category": [
+            {
+                "id": 39440,
+                "name": "Walls",
+                "size_width": "400",
+                "size_height": "400"
+            }
+        ],
+        "images": [
+            "upload_design/8774/Walls/o_1ibbk2tf2t641blq1okt1g92jen1p.webp"
+        ]
+    }
+]
